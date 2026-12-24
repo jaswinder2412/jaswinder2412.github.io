@@ -32,6 +32,9 @@ import tripguide from "./tripguide.png";
 import portfour from "./portfolio4.png";
 import portnine from "./portfolio9.png";
 import portsix from "./portfolio6.png";
+import xavertise from "./xavertise.png";
+import royalpaan from "./royal-paan.png";
+import devopsep1 from "./devops-ep1.png";
 
 export {
   logo,
@@ -65,4 +68,7 @@ export {
   portfour,
   portnine,
   portsix,
+  xavertise,
+  royalpaan,
+  devopsep1,
 };
