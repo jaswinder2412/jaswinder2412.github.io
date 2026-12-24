@@ -3,29 +3,15 @@ import {
   backend,
   creator,
   web,
-  javascript,
-  typescript,
-  html,
-  css,
-  reactjs,
-  redux,
-  tailwind,
-  nodejs,
-  mongodb,
-  git,
-  figma,
-  docker,
-  meta,
-  starbucks,
-  tesla,
-  shopify,
   carrent,
   jobit,
   tripguide,
-  threejs,
   portfour,
   portnine,
   portsix,
+  xavertise,
+  royalpaan,
+  devopsep1,
 } from "../assets";
 
 export const navLinks = [
@@ -35,7 +21,7 @@ export const navLinks = [
   },
   {
     id: "work",
-    title: "Expreience",
+    title: "Experience",
   },
   {
     id: "tech",
@@ -45,6 +31,10 @@ export const navLinks = [
     id: "projects",
     title: "Projects",
   }, 
+  {
+    id: "xavertise",
+    title: "Xavertise",
+  },
   {
     id: "contact",
     title: "Contact",
@@ -70,103 +60,159 @@ const services = [
   },
 ];
 
-const technologies = [
+const skillGroups = [
   {
-    name: "HTML 5",
-    icon: html,
+    "name": "Languages",
+    "items": [
+      "JavaScript",
+      "TypeScript",
+      "PHP",
+      "SQL",
+      "C",
+      "C++",
+      "Java"
+    ]
   },
   {
-    name: "CSS 3",
-    icon: css,
+    "name": "Frontend",
+    "items": [
+      "React",
+      "Redux",
+      "HTML5",
+      "CSS3",
+      "SCSS",
+      "Bootstrap",
+      "Tailwind CSS",
+      "Redux Toolkit",
+      "Three.js"
+    ]
   },
   {
-    name: "JavaScript",
-    icon: javascript,
+    "name": "Backend",
+    "items": [
+      "Node.js",
+      "Express.js",
+      "Laravel",
+      "Yii2",
+      "CodeIgniter",
+      "REST APIs",
+      "GraphQL",
+      "Socket.IO",
+      "Stripe",
+      "PayPal",
+      "Twilio"
+    ]
   },
   {
-    name: "TypeScript",
-    icon: typescript,
+    "name": "Databases",
+    "items": [
+      "MySQL",
+      "PostgreSQL",
+      "MongoDB",
+      "NoSQL"
+    ]
   },
   {
-    name: "React JS",
-    icon: reactjs,
+    "name": "Cloud and tools",
+    "items": [
+      "AWS EC2",
+      "S3",
+      "VPC",
+      "Ubuntu",
+      "Apache",
+      "PM2",
+      "Docker",
+      "Git",
+      "GitHub",
+      "JIRA",
+      "Postman",
+      "CI/CD",
+      "Webpack",
+      "Figma",
+      "Adobe XD"
+    ]
   },
   {
-    name: "Redux Toolkit",
-    icon: redux,
+    "name": "Now learning (DevOps)",
+    "items": ["Linux", "Kubernetes", "Terraform", "GitHub Actions", "Prometheus", "Grafana"]
+  }
+];
+
+const education = [
+  {
+    "title": "Post Graduate Diploma in Web Programming",
+    "school": "CDI College, Montréal",
+    "date": "May 2020 – June 2022"
   },
   {
-    name: "Tailwind CSS",
-    icon: tailwind,
-  },
-  {
-    name: "Node JS",
-    icon: nodejs,
-  },
-  {
-    name: "MongoDB",
-    icon: mongodb,
-  },
-  {
-    name: "Three JS",
-    icon: threejs,
-  },
-  {
-    name: "git",
-    icon: git,
-  },
-  {
-    name: "figma",
-    icon: figma,
-  },
-  {
-    name: "docker",
-    icon: docker,
-  },
+    "title": "Bachelor of Technology in Computer Science",
+    "school": "Adesh Institute of Engineering & Technology, India",
+    "date": "July 2012 – May 2016"
+  }
+];
+
+const certifications = [
+  "Zero To Mastery Academy: React and Computer Science",
+  "React Basic",
+  "SQL Basic"
 ];
 
 const experiences = [
   {
-    title: "Web Developer",
-    company_name: "TBI Mohali",
-    icon: tesla,
-    iconBg: "#E6DEDD",
-    date: "Jun 2017 - April 2019",
-    points: [
-      "Developed interactive and user-friendly UI using HTML5, CSS3, JavaScript, Bootstrap4",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Worked in point-based game for Injoy Global and also gained experience in google service API like Analytics, Maps Location,  Oauth etc",
-      "Participating in code reviews and providing constructive feedback to other developers.",
-      "Used back-end techs like PHP, MySQL to develop server-side apps with Agile and Scrum methodology",
-    ],
+    "title": "Full Stack Engineer",
+    "company_name": "SKM Soft Solutions, Montréal",
+    "date": "February 2023 – Present",
+    "points": [
+      "Design and develop full-stack applications using React, Vite, Redux, Node.js, Express.js and MySQL.",
+      "Build secure REST APIs with JWT authentication and role-based access control.",
+      "Deploy and maintain applications on AWS using EC2, Ubuntu, Apache, SSL and PM2.",
+      "Collaborate with clients and development teams to define requirements and deliver reliable solutions."
+    ]
   },
   {
-    title: "Web Developer",
-    company_name: "Invito Software Solutions,",
-    icon: shopify,
-    iconBg: "#383E56",
-    date: "April 2019 - Jan 2020",
-    points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Integrate and deploy PHP code, including source code on AWS Platform using EC2, VPC & S3 services",
-      "Interacted with clients to identify requirements, performing user research, and presenting deliverable plans",
-      "Developed admin panel in yii2 for the ‘Personal Trainer Finder’ application in which admin can analyse application activities for the application support", 
-      "Completed two small backend admin-based projects for mobile applications in Laravel 8 PHP framework with the implemented socket.io feature with node.js for chat between team",
-    ],
+    "title": "Full Stack Developer",
+    "company_name": "RapidSofts IT Services, India",
+    "date": "March 2021 – December 2022",
+    "points": [
+      "Developed MERN-stack applications and deployed them on AWS EC2 using Ubuntu and Apache.",
+      "Integrated Clover and Datatrax APIs for point-of-sale and travel-booking applications.",
+      "Developed a Laravel charity fundraising platform with Stripe payment integration.",
+      "Built CRUD-based APIs and collaborated with mobile application development teams.",
+      "Worked with Node.js, Express.js, React, Redux, Laravel, Twilio, Socket.IO, PayPal, Stripe and Amazon S3."
+    ]
   },
   {
-    title: "Full stack Developer",
-    company_name: "RapidSofts",
-    icon: meta,
-    iconBg: "#E6DEDD",
-    date: "Mar 2021 - Dec 2022",
-    points: [
-      "Worked in MERN technologies for various projects and deployed them on EC2 instance of aws with ubuntu and apache server",
-      "Completed one POS project with the team which have integration of Clover api, Datatrax api for travel bookings",
-      "Completed charity fundraising project in Laravel with ‘Join as Volunteer’ feature and integrated stripe payment gateway",
-      "Collaborate with Mobile team and completed CRUD based Api for various applications.",
-    ],
+    "title": "Senior PHP Programmer",
+    "company_name": "Invito Software Solutions, Mohali",
+    "date": "April 2019 – January 2020",
+    "points": [
+      "Developed and deployed PHP applications on AWS using EC2, VPC and S3.",
+      "Built Laravel and Yii2 admin panels for mobile and web applications.",
+      "Integrated Socket.IO and Node.js chat functionality.",
+      "Communicated with clients to gather requirements and present project plans.",
+      "Worked with React, Node.js, PostgreSQL, WordPress and Adobe XD."
+    ]
   },
+  {
+    "title": "PHP Developer",
+    "company_name": "The Brihaspati Infotech Pvt. Ltd., Mohali",
+    "date": "July 2017 – April 2019",
+    "points": [
+      "Developed responsive interfaces using HTML5, CSS3, JavaScript and Bootstrap.",
+      "Built server-side applications using PHP, MySQL, CodeIgniter and Yii2.",
+      "Integrated Google APIs, including Analytics, Maps and OAuth.",
+      "Participated in Agile and Scrum development processes."
+    ]
+  },
+  {
+    "title": "PHP Developer",
+    "company_name": "Iniz Solutions, India",
+    "date": "June 2016 – June 2017",
+    "points": [
+      "Developed PHP and WordPress websites and integrated third-party APIs.",
+      "Collaborated with the software development team to deliver client projects."
+    ]
+  }
 ];
 
 const testimonials = [
@@ -197,6 +243,30 @@ const testimonials = [
 ];
 
 const projects = [
+  {
+    name: "Xavertise",
+    description: "My AI-first web design, e-commerce, SEO and agentic AI company site — React, Three.js 3D hero, GSAP animation, real URLs and technical SEO, live on Cloudflare.",
+    tags: [{name:"react",color:"blue-text-gradient"},{name:"three.js",color:"green-text-gradient"},{name:"seo",color:"pink-text-gradient"}],
+    image: xavertise,
+    source_code_link: "https://xavertise.com",
+    link_label: "Visit xavertise.com",
+  },
+  {
+    name: "Royal Paan — Concept redesign",
+    description: "Concept redesign for a paan brand: editorial typography, rich green-and-gold art direction and a single-file build, hosted free on GitHub Pages. Concept work — no client results claimed.",
+    tags: [{name:"html/css",color:"blue-text-gradient"},{name:"design",color:"green-text-gradient"},{name:"github-pages",color:"pink-text-gradient"}],
+    image: royalpaan,
+    source_code_link: "https://jaswinder2412.github.io/royal-paan-concept/",
+    link_label: "View live concept",
+  },
+  {
+    name: "DevOps From Scratch — Episode 1",
+    description: "Animated DevOps tutorial series on the Xavertise YouTube channel. Episode 1: What is DevOps? SDLC, Waterfall vs Agile — stepwise animation synced to voiceover, with Shorts and Reels cuts.",
+    tags: [{name:"devops",color:"blue-text-gradient"},{name:"youtube",color:"green-text-gradient"},{name:"animation",color:"pink-text-gradient"}],
+    image: devopsep1,
+    source_code_link: "https://youtu.be/yG3CtL8CJ_w",
+    link_label: "Watch Episode 1",
+  },
   {
     name: "Infinity collection",
     description:
@@ -325,4 +395,4 @@ const projects = [
   },
 ];
 
-export { services, technologies, experiences, testimonials, projects };
+export { services, skillGroups, education, certifications, experiences, testimonials, projects };
