@@ -1,37 +1,24 @@
-import { BrowserRouter } from "react-router-dom";
+import Scene from "./components/Scene";
+import { Nav, Hero, About, Experience, Skills, Projects, Xavertise, Praise, Contact } from "./components/Sections";
+import useScrollEffects from "./components/useScrollEffects";
 
-import {
-  About,
-  Contact,
-  Experience,
-  Feedbacks,
-  Hero,
-  Navbar,
-  Tech,
-  Works,
-  StarsCanvas,
-} from "./components";
-
-const App = () => {
+export default function App() {
+  useScrollEffects();
   return (
-    <BrowserRouter>
-      <div className="relative z-0 bg-primary">
-        <div className="bg-hero-pattern bg-cover bg-no-repeat bg-center">
-          <Navbar />
-          <Hero />
-        </div>
+    <>
+      <Scene />
+      <div className="progress" aria-hidden="true" />
+      <Nav />
+      <main>
+        <Hero />
         <About />
         <Experience />
-        <Tech />
-        <Works />
-        <Feedbacks />
-        <div className="relative z-0">
-          <Contact />
-          <StarsCanvas />
-        </div>
-      </div>
-    </BrowserRouter>
+        <Skills />
+        <Projects />
+        <Xavertise />
+        <Praise />
+        <Contact />
+      </main>
+    </>
   );
-};
-
-export default App;
+}
