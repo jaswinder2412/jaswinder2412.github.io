@@ -244,6 +244,14 @@ const testimonials = [
 
 const projects = [
   {
+    name: "Daman Construction",
+    description: "Designed and Developed by Xavertise — live website for Daman Construction (owner Damanpreet Singh, Nepean, ON): concrete driveways and slabs, bathroom remodels, basement construction, patios and gazebos, and house painting, with project estimation starting prices, testimonials and contact details.",
+    tags: [{name:"wordpress",color:"blue-text-gradient"},{name:"web-design",color:"green-text-gradient"},{name:"construction",color:"pink-text-gradient"}],
+    image: "https://damanconstruction.com/wp-content/uploads/2025/07/basement-development-calgary-1-ouw2serj9a5e5ppksnchgqlcbytp1qw3f80i5i7eeg-1000x640.jpg",
+    source_code_link: "https://damanconstruction.com/",
+    link_label: "Visit damanconstruction.com",
+  },
+  {
     name: "Xavertise",
     description: "My AI-first web design, e-commerce, SEO and agentic AI company site — React, Three.js 3D hero, GSAP animation, real URLs and technical SEO, live on Cloudflare.",
     tags: [{name:"react",color:"blue-text-gradient"},{name:"three.js",color:"green-text-gradient"},{name:"seo",color:"pink-text-gradient"}],
