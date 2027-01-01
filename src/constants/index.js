@@ -252,6 +252,14 @@ const projects = [
     link_label: "Visit damanconstruction.com",
   },
   {
+    name: "XAVERTISE ERP — Live demo (in development)",
+    description: "Free open-source ERP in development — Next.js landing, login and profile frontend live on Cloudflare Pages, NestJS API on Render, Neon Postgres. Planned CRM, sales, inventory, manufacturing, finance and HR modules. AGPL-3.0.",
+    tags: [{name:"next.js",color:"blue-text-gradient"},{name:"nestjs",color:"green-text-gradient"},{name:"postgresql",color:"pink-text-gradient"}],
+    image: "/xavertise-erp-thumbnail.svg",
+    source_code_link: "https://xavertise-erp.pages.dev/",
+    link_label: "Visit live ERP demo",
+  },
+  {
     name: "Xavertise",
     description: "My AI-first web design, e-commerce, SEO and agentic AI company site — React, Three.js 3D hero, GSAP animation, real URLs and technical SEO, live on Cloudflare.",
     tags: [{name:"react",color:"blue-text-gradient"},{name:"three.js",color:"green-text-gradient"},{name:"seo",color:"pink-text-gradient"}],
